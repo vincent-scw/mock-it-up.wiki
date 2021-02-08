@@ -4,7 +4,6 @@ Static Stub is registered at mock server start by reading ```Spec``` files.
 ## Example
 ```yml
 version: v1
-type: restful
 stubs:
   - request:
       method: get
