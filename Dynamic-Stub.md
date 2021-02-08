@@ -1,4 +1,9 @@
-#Dynamic Stub
+# Dynamic Stub
+Dynamic Stub register stub before test executing.
+
+```
+Install-Package MockItUp.Client
+```
 
 ## Example
 ```csharp
