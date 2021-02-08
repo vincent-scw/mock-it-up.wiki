@@ -42,7 +42,7 @@ A spec file can define multiple ```stubs```. Each ```stub``` should include *req
 | headers    | optional  |                   | A dictionary of http headers                                     |
 
 Rather than static response body, you can also use ```variable```. The variable value comes from Http request. See below:
-| Object     | VariableName      | Request Example         | Usage                   | Replaced with                       |
+| Object     | VariableName      | Request Example         | Usage                   | Replaced by                         |
 |------------|-------------------|-------------------------|-------------------------|-------------------------------------|
 | url path   | p/path            | url ```http://localhost/api/values/1000``` |${p.id}, ${path.id}| 1000            |
 | request body | b/body          | body ```{ "customer": {"id": "C100", name: "somebody" }}``` | ${b.customer.id} | C100        |
